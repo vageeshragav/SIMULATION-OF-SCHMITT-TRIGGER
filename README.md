@@ -18,15 +18,7 @@
 
 
 ## SIMULATION OUTPUT:
-
-
-
-
-
-
-
-
-
+<img width="1912" height="857" alt="Screenshot 2026-11-03 162426" src="https://github.com/user-attachments/assets/939ad65f-aaac-4f4d-b5f3-1e10a6d4bf6f" />
 
 ## RESULT :
 
